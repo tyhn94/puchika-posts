@@ -279,6 +279,11 @@
       "date": "2026-12-01",
       "followers": 13,
       "posts": 84
+    },
+    {
+      "date": "2026-12-02",
+      "followers": 13,
+      "posts": 84
     }
   ],
   "posts": {
@@ -1492,7 +1497,7 @@
       "shares": 0,
       "views": 1653,
       "total_interactions": 39,
-      "ig_reels_avg_watch_time": 10230
+      "ig_reels_avg_watch_time": 10233
     },
     "rly12-dream": {
       "id": "rly12-dream",
@@ -1593,5 +1598,5 @@
       "ig_reels_avg_watch_time": 10749
     }
   },
-  "updatedAt": "2026-12-01T03:15:42.942Z"
+  "updatedAt": "2026-12-02T07:05:23.451Z"
 }
