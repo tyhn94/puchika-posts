@@ -284,6 +284,11 @@
       "date": "2026-12-02",
       "followers": 13,
       "posts": 84
+    },
+    {
+      "date": "2026-12-03",
+      "followers": 13,
+      "posts": 84
     }
   ],
   "posts": {
@@ -1422,7 +1427,7 @@
       "permalink": "https://www.instagram.com/reel/DfwNB5Skx6-/",
       "likes": 0,
       "comments": 0,
-      "reach": 133,
+      "reach": 134,
       "saved": 0,
       "shares": 0,
       "views": 171,
@@ -1439,9 +1444,9 @@
       "reach": 305,
       "saved": 0,
       "shares": 2,
-      "views": 409,
+      "views": 410,
       "total_interactions": 12,
-      "ig_reels_avg_watch_time": 7010
+      "ig_reels_avg_watch_time": 6994
     },
     "rly15-flight": {
       "id": "rly15-flight",
@@ -1453,9 +1458,9 @@
       "reach": 144,
       "saved": 0,
       "shares": 0,
-      "views": 178,
+      "views": 179,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 5410
+      "ig_reels_avg_watch_time": 5378
     },
     "rly7-speaker": {
       "id": "rly7-speaker",
@@ -1467,9 +1472,9 @@
       "reach": 1103,
       "saved": 1,
       "shares": 0,
-      "views": 1877,
+      "views": 1878,
       "total_interactions": 47,
-      "ig_reels_avg_watch_time": 10841
+      "ig_reels_avg_watch_time": 10832
     },
     "rly16-swap": {
       "id": "rly16-swap",
@@ -1481,9 +1486,9 @@
       "reach": 987,
       "saved": 1,
       "shares": 2,
-      "views": 1524,
+      "views": 1525,
       "total_interactions": 35,
-      "ig_reels_avg_watch_time": 9238
+      "ig_reels_avg_watch_time": 9230
     },
     "rly2-like": {
       "id": "rly2-like",
@@ -1495,9 +1500,9 @@
       "reach": 1069,
       "saved": 4,
       "shares": 0,
-      "views": 1653,
+      "views": 1654,
       "total_interactions": 39,
-      "ig_reels_avg_watch_time": 10233
+      "ig_reels_avg_watch_time": 10224
     },
     "rly12-dream": {
       "id": "rly12-dream",
@@ -1506,7 +1511,7 @@
       "permalink": "https://www.instagram.com/reel/Df1Wn_VETVk/",
       "likes": 34,
       "comments": 0,
-      "reach": 751,
+      "reach": 752,
       "saved": 1,
       "shares": 5,
       "views": 1054,
@@ -1579,9 +1584,9 @@
       "reach": 107,
       "saved": 0,
       "shares": 0,
-      "views": 125,
+      "views": 126,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 3324
+      "ig_reels_avg_watch_time": 3335
     },
     "rly18-coaster": {
       "id": "rly18-coaster",
@@ -1593,10 +1598,10 @@
       "reach": 1061,
       "saved": 2,
       "shares": 3,
-      "views": 1619,
+      "views": 1620,
       "total_interactions": 34,
-      "ig_reels_avg_watch_time": 10749
+      "ig_reels_avg_watch_time": 10740
     }
   },
-  "updatedAt": "2026-12-02T07:05:23.451Z"
+  "updatedAt": "2026-12-03T07:05:23.991Z"
 }
