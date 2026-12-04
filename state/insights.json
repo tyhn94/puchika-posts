@@ -289,6 +289,11 @@
       "date": "2026-12-03",
       "followers": 13,
       "posts": 84
+    },
+    {
+      "date": "2026-12-04",
+      "followers": 13,
+      "posts": 84
     }
   ],
   "posts": {
@@ -1200,9 +1205,9 @@
       "reach": 1019,
       "saved": 0,
       "shares": 1,
-      "views": 1744,
+      "views": 1745,
       "total_interactions": 40,
-      "ig_reels_avg_watch_time": 8649
+      "ig_reels_avg_watch_time": 8642
     },
     "rlx5-partner": {
       "id": "rlx5-partner",
@@ -1603,5 +1608,5 @@
       "ig_reels_avg_watch_time": 10740
     }
   },
-  "updatedAt": "2026-12-03T07:05:23.991Z"
+  "updatedAt": "2026-12-04T07:05:24.327Z"
 }
