@@ -304,6 +304,11 @@
       "date": "2026-12-06",
       "followers": 13,
       "posts": 84
+    },
+    {
+      "date": "2026-12-07",
+      "followers": 13,
+      "posts": 84
     }
   ],
   "posts": {
@@ -1610,13 +1615,13 @@
       "permalink": "https://www.instagram.com/reel/Df7JbTZjCqu/",
       "likes": 28,
       "comments": 0,
-      "reach": 1064,
+      "reach": 1066,
       "saved": 2,
       "shares": 3,
-      "views": 1622,
+      "views": 1623,
       "total_interactions": 34,
-      "ig_reels_avg_watch_time": 10722
+      "ig_reels_avg_watch_time": 10725
     }
   },
-  "updatedAt": "2026-12-06T07:05:18.344Z"
+  "updatedAt": "2026-12-07T04:42:02.295Z"
 }
