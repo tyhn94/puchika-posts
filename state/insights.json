@@ -324,6 +324,11 @@
       "date": "2026-12-10",
       "followers": 13,
       "posts": 84
+    },
+    {
+      "date": "2026-12-11",
+      "followers": 13,
+      "posts": 84
     }
   ],
   "posts": {
@@ -1638,5 +1643,5 @@
       "ig_reels_avg_watch_time": 10730
     }
   },
-  "updatedAt": "2026-12-10T05:58:38.784Z"
+  "updatedAt": "2026-12-11T07:05:21.783Z"
 }
