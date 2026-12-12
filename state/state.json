@@ -694,9 +694,9 @@
     "empty": "2026-12-11T07:05:21.783Z"
   },
   "firstRun": "2026-10-06T09:18:43.623Z",
-  "refreshTriedAt": "2026-12-06T13:05:17.779Z",
-  "refreshedAt": "2026-12-06T13:05:17.779Z",
-  "tokenExpiresAt": "2027-02-04T13:05:17.779Z",
+  "refreshTriedAt": "2026-12-12T13:05:23.931Z",
+  "refreshedAt": "2026-12-12T13:05:23.931Z",
+  "tokenExpiresAt": "2027-02-10T13:05:23.931Z",
   "insightsAt": "2026-12-12T05:57:30.940Z",
   "setupFails": 0
 }
